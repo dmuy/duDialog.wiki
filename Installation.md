@@ -13,13 +13,13 @@ import duDialog from '@dmuy/dialog'
 ## CDN
 Use the following if you don't want to host the `js` and `css` files:
 ```
-https://cdn.jsdelivr.net/gh/dmuy/duDialog@{version}/duDialog.css
-https://cdn.jsdelivr.net/gh/dmuy/duDialog@{version}/duDialog.js
+https://cdn.jsdelivr.net/gh/dmuy/duDialog@{version}/dist/duDialog.css
+https://cdn.jsdelivr.net/gh/dmuy/duDialog@{version}/dist/duDialog.js
 ```
 Minified version:
 ```
-https://cdn.jsdelivr.net/gh/dmuy/duDialog@{version}/duDialog.min.css
-https://cdn.jsdelivr.net/gh/dmuy/duDialog@{version}/duDialog.min.js
+https://cdn.jsdelivr.net/gh/dmuy/duDialog@{version}/dist/duDialog.min.css
+https://cdn.jsdelivr.net/gh/dmuy/duDialog@{version}/dist/duDialog.min.js
 ```
 ***Note: Replace `{version}` with the version you want to use.***
 
