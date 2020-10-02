@@ -25,7 +25,7 @@ In your components or pages, you can access the `duDialog()` as `this.$duDialog(
 export default {
   mounted() {
     // default
-    this.$duDialog('Title', 'This is a toast message!')
+    this.$duDialog('Title', 'This is a dialog message!')
     // with options
     this.$duDialog(null, 'Would you like to proceed?', { buttons: this.$duDialog.OK_CANCEL, okText: 'Proceed', cancelText: 'Dismiss' })
   }
