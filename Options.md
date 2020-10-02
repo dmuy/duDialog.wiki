@@ -12,7 +12,7 @@ Dialog action button types:
 ```javascript
 duDialog.DEFAULT    // 1 - default action button (OK)
 duDialog.OK_CANCEL  // 2 - OK and CANCEL buttons
-duDialog.NONE       // 3 - no action button (used with single selection dialog)
+duDialog.NONE       // 0 - no action button (used with single selection dialog)
 ```
 
 ## Configurations
