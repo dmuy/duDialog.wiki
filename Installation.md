@@ -12,18 +12,19 @@ import duDialog from '@dmuy/dialog'
 
 ## CDN
 Use the following if you don't want to host the `js` and `css` files:
+### [UNPKG](https://unpkg.com/)
+```
+https://unpkg.com/@dmuy/dialog@{version}/dist/duDialog.css
+https://unpkg.com/@dmuy/dialog@{version}/dist/duDialog.js
+```
+### [jsDelivr](https://www.jsdelivr.com/features#gh)
 ```
 https://cdn.jsdelivr.net/gh/dmuy/duDialog@{version}/dist/duDialog.css
 https://cdn.jsdelivr.net/gh/dmuy/duDialog@{version}/dist/duDialog.js
 ```
-Minified version:
-```
-https://cdn.jsdelivr.net/gh/dmuy/duDialog@{version}/dist/duDialog.min.css
-https://cdn.jsdelivr.net/gh/dmuy/duDialog@{version}/dist/duDialog.min.js
-```
-***Note: Replace `{version}` with the version you want to use.***
+For production, use the minified version by adding `.min` to the file name (i.e. `duDialog.min.js`)
 
-[Learn more about the CDN](https://www.jsdelivr.com/features#gh)
+***Note: Replace `{version}` with the version you want to use.***
 
 ## Self Hosting
 Copy `duDialog.css` and `duDialog.js` (or the minified versions `*.min.js` and `*.min.css`) in the `dist` folder and include in your app:
