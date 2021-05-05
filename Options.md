@@ -10,9 +10,10 @@ new duDialog(
 
 Dialog action button types:
 ```javascript
-duDialog.DEFAULT    // 1 - default action button (OK)
-duDialog.OK_CANCEL  // 2 - OK and CANCEL buttons
-duDialog.NONE       // 0 - no action button (used with single selection dialog)
+duDialog.DEFAULT        // 1 - default action button (OK)
+duDialog.OK_CANCEL      // 2 - OK and CANCEL buttons
+duDialog.YES_NO_CANCEL  // 3 - YES, NO and CANCEL buttons
+duDialog.NONE           // 0 - no action button (used with single selection dialog)
 ```
 
 ## Configurations
@@ -28,6 +29,10 @@ duDialog.NONE       // 0 - no action button (used with single selection dialog)
   buttons: 1,
   // display text for the 'OK' button
   okText: 'Ok',
+  // display text for the 'YES' button
+  yesText: 'Yes',
+  // display text for the 'NO' button
+  noText: 'No',
   // display text for the 'Cancel' button
   cancelText: 'Cancel',
   // determines if dialog is for item selection
@@ -58,6 +63,18 @@ duDialog.NONE       // 0 - no action button (used with single selection dialog)
  * @param {Event} e - event object
  */
 okClick(e);
+
+/**
+ * Triggers on YES button click; 'this' inside the callback refers to the dialog object
+ * @param {Event} e - event object
+ */
+yesClick(e);
+
+/**
+ * Triggers on NO button click; 'this' inside the callback refers to the dialog object
+ * @param {Event} e - event object
+ */
+noClick(e);
 
 /**
  * Triggers on CANCEL button click; 'this' inside the callback refers to the dialog object
