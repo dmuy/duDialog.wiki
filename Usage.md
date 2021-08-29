@@ -38,6 +38,13 @@ Default item object format. When used you don't have to specify the `valueField`
   value: 'Value'  // item value
 }
 ```
+### Grouped Items
+```javascript
+{
+  group: 'Group name',
+  items: [...item object format here]
+}
+```
 
 ## Single select
 On the `message` parameter, specify an array of string or object and set `selection` configuration to `true`.
