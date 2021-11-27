@@ -27,6 +27,8 @@ duDialog.NONE           // 0 - no action button (used with single selection dial
   dark: false,
   // button types (see above)
   buttons: 1,
+  // hides dialog on (any) button click if there's a defined callback handler
+  hideOnAction: false,
   // display text for the 'OK' button
   okText: 'Ok',
   // display text for the 'YES' button
