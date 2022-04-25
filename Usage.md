@@ -30,6 +30,31 @@ You can combine different configurations to get what you need for a dialog.
 var dlg = new duDialog('Title', 'This is a dialog message.', { init: true });
 ```
 
+## Loading State
+To change the loading state of the dialog, call the `setLoading()` method.
+```javascript
+/**
+ * Triggers on OK button click; 'this' inside the callback refers to the dialog object
+ * @param {Boolean} loading - determines if the dialog is loading
+ * @param {Boolean} cancellable - determines if the loading state is cancellable (Cancel button will not be disabled); defaults to `false` if not specified
+ */
+setLoading(loading, cancellable);
+```
+Example:
+```javascript
+new duDialog(null, 'You have unsaved changes, do you want to save it?', {
+  buttons: duDialog.YES_NO_CANCEL,
+  yesText: 'Save', noText: 'Discard',
+  callbacks: {
+    okClick: function(){
+      this.setLoading(true, true);  // set loading to `true`, and cancellable to `true`
+      // do something
+    }
+  }
+});
+```
+![alt text](https://i.imgur.com/nMSMGTG.png "Dialog loading state")
+
 ## Selection Dialog
 Default item object format. When used you don't have to specify the `valueField` and `textField` configurations.
 ```javascript
