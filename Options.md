@@ -29,6 +29,10 @@ duDialog.NONE           // 0 - no action button (used with single selection dial
   buttons: 1,
   // hides dialog on (any) button click if there's a defined callback handler
   hideOnAction: false,
+  // determines if a Don't show again checkbox will be displayed
+  optOutCb: false,
+  // label for the opt-out checkbox
+  optOutText: 'Don\'t show again',
   // display text for the 'OK' button
   okText: 'Ok',
   // display text for the 'YES' button
@@ -121,4 +125,10 @@ minRequired(min);
  * @param {number} max - maxSelect value (configuration)
  */
 maxReached(max);
+
+/**
+ * Triggers on opt-out checkbox check/uncheck
+ * @param {Boolean} optOut - Opt-out checkbox checked state
+ */
+optOutChanged(optOut);
 ```
