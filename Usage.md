@@ -55,7 +55,7 @@ new duDialog(null, 'You have unsaved changes, do you want to save it?', {
 ```
 ![alt text](https://i.imgur.com/nMSMGTG.png "Dialog loading state")
 
-##Opt-out Checkbox
+## Opt-out Checkbox
 Displays an opt-out checkbox which has customizable label by specifying the `optOutText` config.
 ```javascript
 duDialog(null, 'This action cannot be undone, proceed?', {
