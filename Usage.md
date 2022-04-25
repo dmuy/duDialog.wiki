@@ -55,6 +55,29 @@ new duDialog(null, 'You have unsaved changes, do you want to save it?', {
 ```
 ![alt text](https://i.imgur.com/nMSMGTG.png "Dialog loading state")
 
+##Opt-out Checkbox
+Displays an opt-out checkbox which has customizable label by specifying the `optOutText` config.
+```javascript
+duDialog(null, 'This action cannot be undone, proceed?', {
+  init: true, dark: true,
+  buttons: duDialog.OK_CANCEL,
+  okText: 'Proceed',
+  optOutCb: true,
+  optOutText: 'Don\'t remind me',
+  callbacks: {
+    optOutChanged: function(optOut) {
+      // true or false
+      console.log('optOutChanged', optOut)
+    },
+    okClick: function(e) {
+      console.log('okClick', this)
+      // this.hide()
+    }
+  }
+})
+```
+![alt text](https://i.imgur.com/yTqXpKf.png "Dialog opt-out checkbox")
+
 ## Selection Dialog
 Default item object format. When used you don't have to specify the `valueField` and `textField` configurations.
 ```javascript
