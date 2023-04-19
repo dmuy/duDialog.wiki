@@ -21,7 +21,7 @@ const app = createApp({
 app.use(vueDialog)
 ```
 
-### Nuxt 2
+### Nuxt
 In the `plugins` folder, create `duDialog.js` and paste the Vue 2 script above.
 
 In `nuxt.config.js`
