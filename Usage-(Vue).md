@@ -20,8 +20,8 @@ const app = createApp({
 app.use(vueDialog)
 ```
 
-### Nuxt
-In the `plugins` folder, create `duDialog.js` and paste the script above.
+### Nuxt 2
+In the `plugins` folder, create `duDialog.js` and paste the Vue 2 script above.
 
 In `nuxt.config.js`
 ```javascript
@@ -32,7 +32,7 @@ export default {
 }
 ```
 
-### Usage (Nuxt, Vue 2, Vue 3 Options API)
+### Usage (Nuxt 2, Vue 2, Vue 3 Options API)
 In your components or pages, you can access the `duDialog()` as `this.$duDialog()`
 ```javascript
 // script
