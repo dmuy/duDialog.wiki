@@ -1,6 +1,6 @@
 Welcome to the duDialog wiki!
 
-### Contents
+## Contents
 * [Installation](Installation)
 * [Options](Options)
 * [Usage](Usage)
