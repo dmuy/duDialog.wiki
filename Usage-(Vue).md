@@ -1,3 +1,4 @@
+## Plugin
 ### Vue 2
 In your `app.js`
 ```javascript
@@ -32,7 +33,19 @@ export default {
 }
 ```
 
-### Usage (Nuxt 2, Vue 2, Vue 3 Options API)
+### Nuxt 3
+Create a plugin file `plugins/duDialog.client.js`.
+```javascript
+import vueDialog from '@dmuy/dialog/vue3-dialog'
+
+export default defineNuxtPlugin((nuxtApp) => {
+  nuxtApp.vueApp.use(vueDialog)
+})
+```
+*Note: This method is not yet tested.*
+
+## Usage
+### Options API
 In your components or pages, you can access the `duDialog()` as `this.$duDialog()`
 ```javascript
 // script
@@ -45,7 +58,7 @@ export default {
   }
 }
 ```
-### Usage (Vue 3 Composition API)
+### Composition API
 In your `<script setup>`
 ```javascript
 import { inject } from 'vue'
